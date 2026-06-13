@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Aqua Pro Pressure Washing</title>
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      font-family: Arial, sans-serif;
+
+      background: #0b1d2a;
+
+      color: white;
+
+    }
+
+    header {
+
+      background: #0f3d5e;
+
+      padding: 20px;
+
+      text-align: center;
+
+    }
+
+    header img {
+
+      width: 120px;
+
+      height: auto;
+
+      border-radius: 10px;
+
+    }
+
+    h1 {
+
+      margin: 10px 0 0;
+
+      font-size: 32px;
+
+    }
+
+    .tagline {
+
+      color: #a9d6ff;
+
+      margin-top: 5px;
+
+    }
+
+    .hero {
+
+      padding: 60px 20px;
+
+      text-align: center;
+
+      background: linear-gradient(to bottom, #0f3d5e, #0b1d2a);
+
+    }
+
+    .hero h2 {
+
+      font-size: 28px;
+
+    }
+
+    .btn {
+
+      display: inline-block;
+
+      margin-top: 20px;
+
+      padding: 12px 20px;
+
+      background: #00b7ff;
+
+      color: black;
+
+      font-weight: bold;
+
+      text-decoration: none;
+
+      border-radius: 8px;
+
+    }
+
+    .section {
+
+      padding: 40px 20px;
+
+      text-align: center;
+
+    }
+
+    .services {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+      gap: 15px;
+
+      margin-top: 20px;
+
+    }
+
+    .card {
+
+      background: #12364f;
+
+      padding: 20px;
+
+      border-radius: 10px;
+
+    }
+
+    footer {
+
+      background: #08131c;
+
+      text-align: center;
+
+      padding: 20px;
+
+      font-size: 14px;
+
+      color: #aaa;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <!-- Replace logo.png with your actual file name -->
+
+    <img src="logo.png" alt="Aqua Pro Logo">
+
+    <h1>Aqua Pro Pressure Washing</h1>
+
+    <div class="tagline">Clean • Shine • Restore</div>
+
+  </header>
+
+  <div class="hero">
+
+    <h2>Professional Pressure Washing in Lake County, Ohio</h2>
+
+    <p>Driveways, houses, sidewalks, decks & more</p>
+
+    <a class="btn" href="tel:4404978325">Call Now: 440-497-8325</a>
+
+  </div>
+
+  <div class="section">
+
+    <h2>Our Services</h2>
+
+    <div class="services">
+
+      <div class="card">
+
+        <h3>House Washing</h3>
+
+        <p>Make your home look brand new again.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Driveways</h3>
+
+        <p>Remove dirt, oil stains, and buildup.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Sidewalks</h3>
+
+        <p>Clean and safe walking surfaces.</p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Decks & Fences</h3>
+
+        <p>Restore wood and outdoor areas.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="section">
+
+    <h2>Get a Free Quote</h2>
+
+    <p>Call or text anytime for pricing and availability.</p>
+
+    <a class="btn" href="tel:4404978325">📞 440-497-8325</a>
+
+  </div>
+
+  <footer>
+
+    © 2026 Aqua Pro Pressure Washing • Lake County, Ohio
+
+  </footer>
+
+</body>
+
+</html>
